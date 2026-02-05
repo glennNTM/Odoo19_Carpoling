@@ -10,6 +10,9 @@
     "category": "Customisations",
     "depends": ["base", "sale"],
     "data": [
+        "views/carpooling_menus.xml",
+
+        "security/ir.model.access.csv",
     ],
     "installable": True,
     "application": True,
