@@ -10,7 +10,10 @@
     "category": "Customisations",
     "depends": ["base", "sale"],
     "data": [
+
         "views/carpooling_menus.xml",
+        "views/carpooling_views.xml",
+
 
         "security/ir.model.access.csv",
     ],

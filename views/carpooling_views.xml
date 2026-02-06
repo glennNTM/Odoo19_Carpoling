@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+<record id="carpooling_from_view" model="ir.ui.view">
+    <field name="name">carpooling.carpooling.form</field>
+    <field name="model">carpooling.carpooling</field>
+    <field name="arch" type="xml">
+        <form>
+            <h1>Mon super Formulaire</h1>
+            <group>
+                <field name="name" />
+            </group>
+            <label for="taken_seats" />
+            <field name="taken_seats" />
+            <notebook>
+                <page name="details" string="Details">
+                    <group>
+                        <field name="departure_time" />
+                        <field name="departure_date" />
+                    </group>
+                </page>
+                <page name="other_information" string="Autres informations">
+                    <group>
+                        <field name="note" />
+                    </group>
+                </page>
+
+            </notebook>
+        </form>
+    </field>
+</record>
+
+<record id="carpooling_list_view" model="ir.ui.view">
+    <field name="name">carpooling.carpooling.list</field>
+    <field name="model">carpooling.carpooling</field>
+    <field name="arch" type="xml">
+        <list>
+            <field name="name" />   
+            <field name="taken_seats" />
+        </list>
+    </field>
+</record>
+
+<record id="carpooling_kanban_view" model="ir.ui.view">
+    <field name="name">carpooling.carpooling.kanban</field>
+    <field name="model">carpooling.carpooling</field>
+    <field name="arch" type="xml">
+        <kanban>
+            <field name="name" />   
+            <field name="taken_seats" />
+            <template>
+                <t t-name="card">
+                    <div class="oe_kanban_global_click">
+                        <div class="oe_kanban_content">
+                            <strong class="o_kanban_record_title"><span><field name="name" /></span></strong>
+                        </div>
+                        <div class="oe_kanban_content">
+                            <strong class="o_kanban_record_title"><span><field name="taken_seats" /></span></strong>
+                        </div>
+                    </div>
+                </t>
+            </template>
+        </kanban>
+    </field>
+</record>
+    <!--Actions -->
+    <record id="carpool_action" model="ir.actions.act_window">
+        <field name="name">Find Carpool</field>
+        <field name="res_model">carpooling.carpooling</field>
+        <field name="view_mode">list,form,kanban</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create new asset model
+            </p>
+        </field>
+    </record>
+
+</odoo>
