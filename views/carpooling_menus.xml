@@ -39,7 +39,7 @@
 
     <menuitem
         id="carpooling_menu_journeys"
-        name="Joureys"
+        name="Journeys"
         parent="carpooling.root_menu"
         action="carpool_action"
         sequence="10"/>
@@ -50,5 +50,13 @@
         parent="carpooling.root_menu"
         action="carpool_action"
         sequence="10"/>
+
+    <menuitem
+        id="nalios_help_menu"
+        name="Help on Nalios"
+        parent="carpooling.root_menu"
+        action="action_nalios_site"
+        sequence="10"
+        />
 
 </odoo>

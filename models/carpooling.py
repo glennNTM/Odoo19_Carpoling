@@ -15,3 +15,7 @@ class Carpooling(models.Model):
         ('available', 'Has seats available'),
         ('full', 'Full')
     ], default= 'new')
+
+    def increment_departure_time(self):
+        for rec in self:
+            rec.departure_time += 1
